@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naidelyn Gregorio · Desarrollo de software</title>
+<meta name="description" content="Servicios freelance de desarrollo de software a la medida, automatización y administración de servidores. Naidelyn de Jesús Gregorio Morales — México.">
+<style>
+  :root {
+    --bg: #fafaf9;
+    --card: #ffffff;
+    --ink: #1c1917;
+    --muted: #57534e;
+    --accent: #0f766e;
+    --accent-soft: #ccfbf1;
+    --line: #e7e5e4;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    border-top: 4px solid var(--accent);
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+
+  header { padding: 72px 0 48px; }
+  .kicker {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: clamp(1.7rem, 5vw, 2.5rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  .tagline {
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 56ch;
+    margin-bottom: 28px;
+  }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-decoration: none;
+    transition: opacity 0.15s ease;
+  }
+  .btn:hover { opacity: 0.85; }
+  .btn-primary { background: var(--accent); color: #fff; }
+  .btn-ghost { border: 1px solid var(--line); color: var(--ink); background: var(--card); }
+
+  section { padding: 40px 0; border-top: 1px solid var(--line); }
+  h2 {
+    font-size: 1.25rem;
+    letter-spacing: -0.01em;
+    margin-bottom: 20px;
+  }
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 10px; height: 10px;
+    background: var(--accent);
+    border-radius: 3px;
+    margin-right: 10px;
+  }
+  p + p { margin-top: 12px; }
+  .lead { color: var(--ink); max-width: 64ch; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 22px;
+  }
+  .card h3 { font-size: 1.02rem; margin-bottom: 8px; }
+  .card p { font-size: 0.93rem; color: var(--muted); }
+
+  ol.steps { list-style: none; counter-reset: paso; max-width: 64ch; }
+  ol.steps li {
+    counter-increment: paso;
+    position: relative;
+    padding-left: 52px;
+    margin-bottom: 18px;
+  }
+  ol.steps li::before {
+    content: counter(paso);
+    position: absolute;
+    left: 0; top: 2px;
+    width: 34px; height: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    border-radius: 10px;
+  }
+  ol.steps b { display: block; }
+  ol.steps span { color: var(--muted); font-size: 0.95rem; }
+
+  .contact-box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .contact-box p { max-width: 40ch; }
+  .contact-box .mail { font-weight: 600; color: var(--accent); text-decoration: none; }
+  .contact-box .mail:hover { text-decoration: underline; }
+
+  footer {
+    padding: 32px 0 48px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.88rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: space-between;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <span class="kicker">Servicios freelance · México</span>
+    <h1>Naidelyn de Jesús Gregorio Morales</h1>
+    <p class="tagline">Desarrollo de software a la medida, automatización de procesos y administración de servidores y sistemas para clientes por proyecto o mensualidad.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="mailto:gregorionaidelyn@icloud.com">Escríbeme</a>
+      <a class="btn btn-ghost" href="https://github.com/Goburouv" rel="noopener">GitHub · @Goburouv</a>
+    </div>
+  </header>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p class="lead">Soy profesional independiente de tecnología. Desarrollo herramientas y aplicaciones a la medida, automatizo procesos y administro la infraestructura que los sostiene: servidores Linux, bases de datos y sistemas en producción.</p>
+    <p class="lead">Trabajo de forma remota, en español o inglés. En línea uso el alias «Mystics».</p>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Desarrollo a la medida</h3>
+        <p>Herramientas de escritorio, utilidades y scripts adaptados a tu flujo de trabajo. Principalmente C#, C++ y Python.</p>
+      </div>
+      <div class="card">
+        <h3>Administración de servidores</h3>
+        <p>Despliegue, mantenimiento, respaldos y monitoreo de servidores Linux y bases de datos (PostgreSQL, MySQL).</p>
+      </div>
+      <div class="card">
+        <h3>Automatización de procesos</h3>
+        <p>Tareas programadas, procesamiento de datos e integración entre sistemas para eliminar trabajo manual repetitivo.</p>
+      </div>
+      <div class="card">
+        <h3>Consultoría y soporte técnico</h3>
+        <p>Diagnóstico de problemas, mantenimiento de software existente y acompañamiento técnico continuo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="como-trabajo">
+    <h2>Cómo trabajo</h2>
+    <ol class="steps">
+      <li>
+        <b>Me cuentas lo que necesitas</b>
+        <span>Un correo con la idea o el problema es suficiente para empezar.</span>
+      </li>
+      <li>
+        <b>Te envío una propuesta</b>
+        <span>Alcance, tiempos y precio claros — por proyecto cerrado o mensualidad.</span>
+      </li>
+      <li>
+        <b>Entregas y seguimiento</b>
+        <span>Comunicación constante durante el trabajo. Los pagos se procesan de forma segura con Stripe, mediante enlace de pago o factura.</span>
+      </li>
+    </ol>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <div class="contact-box">
+      <p>¿Tienes un proyecto en mente o necesitas apoyo técnico continuo? Escríbeme y te respondo con gusto.</p>
+      <a class="mail" href="mailto:gregorionaidelyn@icloud.com">gregorionaidelyn@icloud.com</a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Naidelyn de Jesús Gregorio Morales · «Mystics»</span>
+    <a href="https://github.com/Goburouv" rel="noopener">github.com/Goburouv</a>
+  </footer>
+
+</div>
+</body>
+</html>
